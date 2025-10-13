@@ -3,6 +3,7 @@ import clsx from 'clsx';
 
 export default function InvoiceStatus({ status }: { status: string }) {
   return (
+    // using clsx to conditionally apply css classes
     <span
       className={clsx(
         'inline-flex items-center rounded-full px-2 py-1 text-xs',
